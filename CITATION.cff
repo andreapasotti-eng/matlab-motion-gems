@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "MATLAB Motion Analysis Gems"
+authors:
+  - family-names: "Pasotti"
+    given-names: "Andrea"
+abstract: >-
+  Curated collection of modular MATLAB and GNU Octave algorithms for wearable IMU processing, biomechanical filtering, gait segmentation, time-frequency analysis, and posturography.
+keywords:
+  - biomechanics
+  - gait-analysis
+  - imu
+  - wavelet
+  - signal-processing
+  - matlab
+license: MIT
+repository-code: "https://github.com/andreapasotti-eng/matlab-motion-gems"
